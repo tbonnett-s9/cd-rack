@@ -1,0 +1,78 @@
+{
+  "latitude": 52.453995,
+  "longitude": 1.5745392,
+  "generationtime_ms": 0.4063844680786133,
+  "utc_offset_seconds": 0,
+  "timezone": "Europe/London",
+  "timezone_abbreviation": "GMT",
+  "elevation": 11.0,
+  "current_units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "°C",
+    "apparent_temperature": "°C",
+    "weather_code": "wmo code",
+    "wind_speed_10m": "mp/h"
+  },
+  "current": {
+    "time": "2026-12-31T22:15",
+    "interval": 900,
+    "temperature_2m": 4.5,
+    "apparent_temperature": -0.5,
+    "weather_code": 2,
+    "wind_speed_10m": 13.4
+  },
+  "daily_units": {
+    "time": "iso8601",
+    "temperature_2m_max": "°C",
+    "temperature_2m_min": "°C",
+    "weather_code": "wmo code",
+    "sunrise": "iso8601",
+    "sunset": "iso8601"
+  },
+  "daily": {
+    "time": [
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04"
+    ],
+    "temperature_2m_max": [
+      5.6,
+      4.6,
+      4.5,
+      3.2,
+      5.9
+    ],
+    "temperature_2m_min": [
+      1.9,
+      0.5,
+      0.6,
+      -1.7,
+      -1.0
+    ],
+    "weather_code": [
+      51,
+      63,
+      53,
+      51,
+      3
+    ],
+    "sunrise": [
+      "2026-12-31T08:04",
+      "2027-01-01T08:04",
+      "2027-01-02T08:03",
+      "2027-01-03T08:03",
+      "2027-01-04T08:03"
+    ],
+    "sunset": [
+      "2026-12-31T15:49",
+      "2027-01-01T15:50",
+      "2027-01-02T15:51",
+      "2027-01-03T15:52",
+      "2027-01-04T15:53"
+    ]
+  },
+  "place": "Beccles"
+}
